@@ -1,163 +1,106 @@
 <!DOCTYPE html>
-<html lang=en>
+<html lang="en">
 <head>
-  <meta charset=UTF-8>
-  <meta name=viewport content=width=device-width, initial-scale=1.0>
-  <title>Privacy Policy - Nested: Task Strategy</title>
-  <link rel=preconnect href=https://fonts.googleapis.com>
-  <link rel=preconnect href=https://fonts.gstatic.com crossorigin>
-  <link href=https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap rel=stylesheet>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy: Nested</title>
   <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --border: #334155;
-      --primary: #6366f1;
-      --text: #f8fafc;
-      --text-muted: #94a3b8;
+    :root { --page:#FFF3E4; --surface:#FFFAF2; --ink:#2B1F1A; --muted:#6F574D; --line:#EBD6C2; --accent:#A84F0C; }
+    @media (prefers-color-scheme: dark) {
+      :root { --page:#1C1612; --surface:#26201B; --ink:#F4EAE0; --muted:#B9A79B; --line:#3A302A; --accent:#E3A765; }
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 40px 20px 80px;
-      line-height: 1.6;
-    }
-    .container {
-      max-width: 680px;
-      width: 100%;
-    }
-    header {
-      margin-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 24px;
-    }
-    h1 {
-      font-size: 28px;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 8px;
-    }
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
-    }
-    h2 {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 12px;
-    }
-    p {
-      color: #cbd5e1;
-      font-size: 15px;
-      margin-bottom: 12px;
-    }
-    ul {
-      padding-left: 20px;
-      color: #cbd5e1;
-      font-size: 15px;
-      margin-bottom: 12px;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-    .badge {
-      display: inline-block;
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px solid #10b981;
-      color: #10b981;
-      padding: 4px 10px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    a {
-      color: #818cf8;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    .back-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 24px;
-      font-weight: 600;
-      font-size: 14px;
-    }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--page); color: var(--ink); line-height: 1.6; padding: 32px 20px 72px; display: flex; justify-content: center; }
+    main { max-width: 680px; width: 100%; }
+    h1 { font-size: 28px; line-height: 1.2; margin-bottom: 6px; }
+    .sub { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    section { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin-bottom: 16px; }
+    h2 { font-size: 17px; color: var(--accent); margin-bottom: 8px; }
+    p, li { font-size: 15px; }
+    p { margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); }
   </style>
 </head>
 <body>
-  <div class=container>
-    <a href=index.html class=back-btn>&larr; Back to App</a>
-    <header>
-      <h1>Privacy Policy</h1>
-      <p class=subtitle><strong>Nested: Task Strategy</strong> &bull; Studio X Anywhere<br>Effective Date: September 8, 2026</p>
-    </header>
+<main>
+  <p class="sub"><a href="index.html">&larr; Back</a></p>
+  <h1>Privacy</h1>
+  <p class="sub"><strong>Nested</strong> (Nested: To-Do List &amp; Planner) · Studio X Anywhere<br>In force from the release of version 2.9.0. It replaces the page dated 8 September 2026.</p>
 
-    <div class=badge>&check; Zero Data Collection Verified</div>
+  <section>
+    <h2>The short version</h2>
+    <p>Your tasks are kept on this phone and saved as you go. A backup goes only where you send it.</p>
+    <p>Usage counts say which parts of Nested are used, such as screens, buttons, and a plan or a tip being chosen. No task names, project details, notes or anything personal is ever sent.</p>
+    <p>Nested has no account and no server of its own. It shows no ads and sells nothing about you.</p>
+    <p>Two things leave the phone, and only these: anonymous counts of which features are used (you can turn this off), and whatever Google Play itself handles when you buy Nested Pro or leave a tip.</p>
+  </section>
 
-    <section>
-      <h2>1. Overview</h2>
-      <p><strong>Nested: Task Strategy</strong> is designed from the ground up to respect your privacy. The application operates entirely offline-first. We believe your productivity, projects, workflows, and task hierarchies belong solely to you.</p>
-    </section>
+  <section>
+    <h2>What stays on your phone</h2>
+    <ul>
+      <li>Your projects and tasks, their notes, weights, dates and times.</li>
+      <li>Your settings, and the copy Nested keeps of your tasks for each of the last seven days.</li>
+      <li>While reminders are on, the hour of the day at which you tick each step (the hour only, kept for 21 days), so "Let Nested find my time" can start at once. It is used on the phone to time a reminder and is never sent anywhere.</li>
+      <li>Whether you are a Founding Member or have Nested Pro. A Founding Member Pass is redeemed in Google Play and kept on your Google account; Nested keeps no code. How many tips you have given, so the Menu can say thank you; it stays on the phone.</li>
+    </ul>
+    <p>If Android's own backup is on, Google keeps an encrypted copy of the app's data in your Google account so it can be put back on a new phone. That is a feature of your phone, run by Google, and you control it in the phone's settings.</p>
+    <p>A backup file is made only when you ask for one, or when you turn on "Keep a backup file up to date" and choose a folder. That file is encrypted with a password only you know.</p>
+  </section>
 
-    <section>
-      <h2>2. Data Collection and Usage</h2>
-      <p>We do not collect, transmit, sell, or share any personal information. Specifically:</p>
-      <ul>
-        <li><strong>No Personal Identifiers:</strong> We do not collect names, email addresses, phone numbers, or user accounts.</li>
-        <li><strong>No Task Content:</strong> All tasks, subtasks, descriptions, completion states, and weights remain stored locally on your device.</li>
-        <li><strong>No Location Data:</strong> The application does not request, access, or track device GPS or geographic location.</li>
-        <li><strong>No Financial or Payment Data:</strong> No payment details or purchase histories are collected through the application.</li>
-      </ul>
-    </section>
+  <section>
+    <h2>What is counted, and why</h2>
+    <p>To learn which parts of the app help and where people get stuck, Nested sends anonymous usage counts:</p>
+    <ul>
+      <li>which screens are opened and which buttons are used, as names from a fixed list;</li>
+      <li>the app's version, the Android version and the phone's language;</li>
+      <li>each time the app opens, roughly how long it has been installed and on how many of the last seven days it was opened, as rounded groups;</li>
+      <li>whether you have Nested Pro and how (Founding Member, bought, or not), and when the Nested Pro screen is opened, which plan is chosen, a free trial started, a plan bought or a Founding Member Pass redeemed; and when a tip is given, only its size. Never a price paid, a card, an order number or anything from Google Play's receipt.</li>
+    </ul>
+    <p><strong>Never sent:</strong> the names of your tasks or projects, your notes, your dates, anything you type; your name, email or phone number; an advertising ID; any ID that follows you or your phone. A random number made each time the app starts groups that one visit's counts; it is held in memory only and is gone when the app closes.</p>
+    <p>The counts go to Aptabase, an analytics service that stores them in the European Union and works only on our behalf. Like any web request, a count arrives from an internet address; Aptabase says it uses the address only in passing (to tell which country, and to tell one day's visits apart) and does not store it.</p>
+    <p><strong>Your choice:</strong> Menu › Help improve Nested › turn off "Share anonymous usage counts". The same page shows exactly what was sent today. In the European Union, the United Kingdom, Norway, Iceland, Liechtenstein and Switzerland, counting is off until you say yes.</p>
+    <p>Aptabase says it stores counts for up to 5 years. Because nothing in them points to a person, we cannot find or delete "your" counts on request; turning counting off stops any more being sent.</p>
+  </section>
 
-    <section>
-      <h2>3. Data Storage & Security</h2>
-      <p>All application data is stored locally in your device's private storage (such as Android SharedPreferences or Web LocalStorage). Your data never leaves your device unless you explicitly export it using the application's manual backup and export features.</p>
-    </section>
+  <section>
+    <h2>Buying Nested Pro, and tips</h2>
+    <p>Purchases, including the optional tips under Menu › Support Nested, are made through Google Play. A tip is a one-time purchase that unlocks nothing; only its size (small, medium, large or huge) is counted, never a price. Google handles the payment and tells the app only whether Nested Pro is owned. Nested never sees your card or bank details and keeps no record of purchases outside your phone. Google's own privacy policy covers what Google does.</p>
+  </section>
 
-    <section>
-      <h2>4. Third-Party Services & SDKs</h2>
-      <p>Nested: Task Strategy does not integrate advertising SDKs, tracking pixels, behavioral analytics engines, or third-party behavioral profiling tools.</p>
-    </section>
+  <section>
+    <h2>The widget, and the rating card</h2>
+    <p>If you add the Nested widget, the name of your next step is shown on your home screen. It stays on this phone.</p>
+    <p>Now and then Nested may show Google Play's own rating card. What you write there goes to Google Play, not to us.</p>
+  </section>
 
-    <section>
-      <h2>5. Permissions Requested</h2>
-      <p>The application requires minimal device permissions. It does not require access to your camera, microphone, contacts, photo library, or system accounts.</p>
-    </section>
+  <section>
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Internet and network state:</strong> for Google Play purchases and the anonymous counts.</li>
+      <li><strong>Notifications:</strong> asked only when you turn reminders on.</li>
+      <li><strong>Starting after the phone restarts, and noticing a change of time zone:</strong> granted when the app is installed; Nested uses them only to set your reminders again or to stop one from arriving at the wrong hour. With reminders off they do nothing.</li>
+    </ul>
+    <p>Nested does not use your location, contacts, camera, microphone or photos.</p>
+  </section>
 
-    <section>
-      <h2>6. Google Play Data Safety Compliance</h2>
-      <p>In accordance with Google Play Developer Policy:</p>
-      <ul>
-        <li><strong>Data Collected:</strong> None.</li>
-        <li><strong>Data Shared:</strong> None.</li>
-        <li><strong>Encryption in Transit:</strong> Not applicable (no network transmission occurs).</li>
-        <li><strong>Account Deletion:</strong> Not applicable (no account creation required). You may permanently erase all app data by clearing the application storage in device settings or deleting the app.</li>
-      </ul>
-    </section>
+  <section>
+    <h2>Children</h2>
+    <p>Nested is a general tool and is not directed at children under 13.</p>
+  </section>
 
-    <section>
-      <h2>7. Contact Us</h2>
-      <p>If you have any questions or suggestions regarding this Privacy Policy, please contact Studio X Anywhere through our official repository:</p>
-      <p><a href="https://github.com/studioxanywhere-hub/Nested-TaskStrategy">https://github.com/studioxanywhere-hub/Nested-TaskStrategy</a></p>
-    </section>
-  </div>
+  <section>
+    <h2>Deleting everything</h2>
+    <p>There is no account to delete. Removing the app, or clearing its storage in the phone's settings, erases everything Nested keeps. Backup files you saved yourself stay where you put them until you delete them.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <p>Write to <a href="mailto:studioxanywhere@gmail.com">studioxanywhere@gmail.com</a>, or use "Send feedback" in the app's menu.</p>
+    <p>If this page changes, the date at the top changes with it.</p>
+  </section>
+</main>
 </body>
 </html>
